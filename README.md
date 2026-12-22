@@ -6,17 +6,19 @@ I’m an infrastructure engineer at heart. I started with Windows Server and Cis
 
 My favourite part of the job is figuring out why something broke, then building a way for the next person to catch it sooner.
 
-### [Azure platform reference](https://github.com/John6810/azure-platform-reference)
+### [My articles on Azure and Terraform](https://jonathan-aerts.dev/blog)
 
-Who creates a private endpoint’s DNS record? This independent lab models a hub, two spokes and private Blob storage. The plan stops if the caller declares that Azure Policy already owns the DNS zone group.
+**[Why did Terraform show no changes during a DNS failure?](https://jonathan-aerts.dev/blog/terraform-plan-no-changes)**
 
-[Terraform implementation](https://github.com/John6810/azure-platform-reference/blob/main/modules/fabric/blob.tf) · [Tests with a mock provider](https://github.com/John6810/azure-platform-reference/tree/main/tests) · [Design decisions](https://github.com/John6810/azure-platform-reference/blob/main/docs/decisions.md) · [CI results](https://github.com/John6810/azure-platform-reference/actions/workflows/verify.yml)
+A user opened Windows App and found no desktops. I traced the missing DNS record to a gap between Azure Policy and the Terraform module for private endpoints.
 
-### Azure infrastructure in practice
+**[What changed in our second Azure landing zone?](https://jonathan-aerts.dev/blog/second-landing-zone-real-test)**
 
-- **[A private endpoint had no DNS record. Terraform reported no changes.](https://jonathan-aerts.dev/blog/terraform-plan-no-changes)** How a missing Azure Policy assignment and `ignore_changes` combined to hide the failure.
-- **[What changed in the second landing zone?](https://jonathan-aerts.dev/blog/second-landing-zone-real-test)** We reused the deployment pipeline and conventions. Only six values differed between the two repositories.
-- **[Testing a shared Terraform library](https://jonathan-aerts.dev/blog/terraform-module-library-as-a-product)** Four landing zones use the same modules. We test changed modules on each pull request and run the full suite every week.
+We reused the pipeline and changed just six values. We still had to work out which IP ranges were safe to use.
+
+**[How we test 79 Terraform modules](https://jonathan-aerts.dev/blog/terraform-module-library-as-a-product)**
+
+Four landing zones pull directly from the main branch. We test changed modules on each pull request and run the full suite every week.
 
 For context on the banking project, [Microsoft describes POST Luxembourg’s move to Azure](https://www.microsoft.com/en/customers/story/24351-post-luxembourg-azure).
 
