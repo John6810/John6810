@@ -6,6 +6,12 @@ I’m an infrastructure engineer at heart. I started with Windows Server and Cis
 
 My favourite part of the job is figuring out why something broke, then building a way for the next person to catch it sooner.
 
+### [Azure platform reference](https://github.com/John6810/azure-platform-reference)
+
+Who creates a private endpoint’s DNS record? This independent lab models a hub, two spokes and private Blob storage. The plan stops if the caller declares that Azure Policy already owns the DNS zone group.
+
+[Terraform implementation](https://github.com/John6810/azure-platform-reference/blob/main/modules/fabric/blob.tf) · [Ten tests with a mock provider](https://github.com/John6810/azure-platform-reference/tree/main/tests) · [Design decisions](https://github.com/John6810/azure-platform-reference/blob/main/docs/decisions.md) · [CI results](https://github.com/John6810/azure-platform-reference/actions/workflows/verify.yml)
+
 ### Azure infrastructure in practice
 
 - **[A private endpoint had no DNS record. Terraform reported no changes.](https://jonathan-aerts.dev/blog/terraform-plan-no-changes)** How a missing Azure Policy assignment and `ignore_changes` combined to hide the failure.
