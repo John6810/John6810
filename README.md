@@ -26,6 +26,6 @@ For context on the banking project, [Microsoft describes POST Luxembourg’s mov
 
 ### Get in touch
 
-I live in Belgium and work in Luxembourg. I’m planning a move to Japan and remain open to senior individual contributor roles across EMEA.
+I live in Belgium and work in Luxembourg. I’m open to discussing senior engineering and cloud architecture roles in Japan and across EMEA.
 
 [CV in English](https://jonathan-aerts.dev/en) · [Français](https://jonathan-aerts.dev/) · [日本語](https://jonathan-aerts.dev/ja) · [LinkedIn](https://www.linkedin.com/in/jaerts085/)
