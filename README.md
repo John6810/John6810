@@ -10,7 +10,7 @@ My favourite part of the job is figuring out why something broke, then building 
 
 Who creates a private endpoint’s DNS record? This independent lab models a hub, two spokes and private Blob storage. The plan stops if the caller declares that Azure Policy already owns the DNS zone group.
 
-[Terraform implementation](https://github.com/John6810/azure-platform-reference/blob/main/modules/fabric/blob.tf) · [Ten tests with a mock provider](https://github.com/John6810/azure-platform-reference/tree/main/tests) · [Design decisions](https://github.com/John6810/azure-platform-reference/blob/main/docs/decisions.md) · [CI results](https://github.com/John6810/azure-platform-reference/actions/workflows/verify.yml)
+[Terraform implementation](https://github.com/John6810/azure-platform-reference/blob/main/modules/fabric/blob.tf) · [Tests with a mock provider](https://github.com/John6810/azure-platform-reference/tree/main/tests) · [Design decisions](https://github.com/John6810/azure-platform-reference/blob/main/docs/decisions.md) · [CI results](https://github.com/John6810/azure-platform-reference/actions/workflows/verify.yml)
 
 ### Azure infrastructure in practice
 
