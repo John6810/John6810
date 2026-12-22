@@ -1,57 +1,25 @@
 <p align="center">
-  <img src="hero.svg" width="830" alt="Jonathan Aerts — Senior Cloud Platform Architect. Enterprise cloud foundations built as code and designed for teams. 26 Azure subscriptions; 35+ engineers onboarded.">
+  <img src="./hero.svg" width="100%" alt="Jonathan Aerts — Senior Cloud Platform Architect at POST Luxembourg. Azure infrastructure and automation.">
 </p>
 
-<p align="center">
-  <a href="https://jonathan-aerts.dev"><strong>Visit my portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/jaerts085"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="#projects"><strong>Explore my projects ↓</strong></a>
-</p>
+I’m an infrastructure engineer at heart. I started with Windows Server and Cisco networks. Today I design and run **Azure platforms at POST Luxembourg** and automate deployments with **Terraform, Terragrunt and Azure DevOps**.
 
-I design and govern enterprise-scale **Azure foundations**: landing zones, hub-and-spoke networking, policy-as-code and GitOps-driven infrastructure. I built an Azure landing zone from scratch for a regulated financial workload, spanning **26 subscriptions** and onboarding **35+ engineers**.
+My favourite part of the job is figuring out why something broke, then building a way for the next person to catch it sooner.
 
-Belgium-based · Open to senior individual contributor roles across EMEA.
+### Azure infrastructure in practice
 
-### `~/projects`
+- **[A private endpoint had no DNS record. Terraform reported no changes.](https://jonathan-aerts.dev/blog/terraform-plan-no-changes)** How a missing Azure Policy assignment and `ignore_changes` combined to hide the failure.
+- **[What changed in the second landing zone?](https://jonathan-aerts.dev/blog/second-landing-zone-real-test)** We reused the deployment pipeline and conventions. Only six values differed between the two repositories.
+- **[Testing a shared Terraform library](https://jonathan-aerts.dev/blog/terraform-module-library-as-a-product)** Four landing zones use the same modules. We test changed modules on each pull request and run the full suite every week.
 
-<a id="projects"></a>
+For context on the banking project, [Microsoft describes POST Luxembourg’s move to Azure](https://www.microsoft.com/en/customers/story/24351-post-luxembourg-azure).
 
-<a href="https://github.com/John6810/Ratatoskr#-quick-start">
-  <img src="ratatoskr.svg" width="830" alt="Ratatoskr — a GitOps deployment stack for UNIT3D, from Docker Compose to Kubernetes. Docker, Kustomize and Argo CD. Open the quick start.">
-</a>
+### Side projects
 
-**[Deploy with Docker Compose →](https://github.com/John6810/Ratatoskr#-quick-start)** · [Architecture](https://github.com/John6810/Ratatoskr/blob/main/docs/architecture.md) · [Source](https://github.com/John6810/Ratatoskr)
+[**myaudi-api**](https://github.com/John6810/myaudi-api) is an independent Python client and FastAPI service for Audi Connect, based on [audi_connect_ha](https://github.com/audiconnect/audi_connect_ha/). [**Ratatoskr**](https://github.com/John6810/Ratatoskr) is where I work on deployment, backup and recovery for UNIT3D.
 
-Deployment templates with Kubernetes production overlays, NetworkPolicies, autoscaling, backup and restore documentation. Helm and Terraform are on the roadmap.
+### Get in touch
 
-<a href="https://github.com/John6810/myaudi-api#quick-start">
-  <img src="myaudi.svg" width="830" alt="myaudi-api — Python client and FastAPI REST API for Audi Connect. Vehicle data, remote actions and webhooks. Open the quick start.">
-</a>
+I live in Belgium and work in Luxembourg. I’m planning a move to Japan and remain open to senior individual contributor roles across EMEA.
 
-**[Try the Python client →](https://github.com/John6810/myaudi-api#quick-start)** · [API reference](https://github.com/John6810/myaudi-api/blob/main/docs/api-reference.md) · [Source](https://github.com/John6810/myaudi-api)
-
-CLI and HTTP access to vehicle status and remote actions, with OAuth token management, webhook notifications and Prometheus metrics. Independent project, based on [audi_connect_ha](https://github.com/audiconnect/audi_connect_ha/); not affiliated with Audi.
-
-### `~/approach`
-
-<img src="principle.svg" width="830" alt="Make infrastructure repeatable. Make operations understandable.">
-
-- **Govern the foundation** — CAF-aligned landing zones, management groups and policy-as-code.
-- **Automate the path** — Terraform, Terragrunt, Azure Verified Modules and GitOps workflows.
-- **Design for operation** — secure connectivity, private endpoints and AMBA-based monitoring.
-- **Enable the team** — self-service infrastructure, golden paths and developer enablement.
-
-### `~/stack`
-
-**Cloud** &nbsp; Azure · Landing Zones · Governance<br>
-**Infrastructure** &nbsp; Terraform · Terragrunt · Azure Verified Modules<br>
-**Delivery** &nbsp; Kubernetes · Argo CD · GitHub Actions<br>
-**Integration** &nbsp; Python · FastAPI · Docker
-
-### `~/now`
-
-Exploring AWS landing zone patterns with Control Tower and SCPs, and writing up practical lessons on [my blog](https://jonathan-aerts.dev/blog).
-
----
-
-**Building a cloud platform or growing a platform team?** [Let's connect →](https://www.linkedin.com/in/jaerts085)
+[CV in English](https://jonathan-aerts.dev/en) · [Français](https://jonathan-aerts.dev/) · [日本語](https://jonathan-aerts.dev/ja) · [LinkedIn](https://www.linkedin.com/in/jaerts085/)

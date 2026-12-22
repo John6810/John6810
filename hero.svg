@@ -1,1 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="355" viewBox="0 0 830 355" role="img" aria-labelledby="title"><title id="title">Jonathan Aerts — Senior Cloud Platform Architect. 26 Azure subscriptions. 35+ engineers onboarded.</title><rect x="1" y="1" width="828" height="353" rx="18" fill="#0c1624" stroke="#263b50"/><text x="36" y="42" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#80d4ed" letter-spacing="2">JA / JOHN6810</text><text x="794" y="42" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#9baec0" text-anchor="end" letter-spacing="1">CLOUD / PLATFORM / CODE</text><text x="36" y="101" font-family="Arial, Helvetica, sans-serif" font-size="42" fill="#e6edf3" font-weight="700">Jonathan Aerts</text><text x="36" y="137" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#80d4ed" >Senior Cloud Platform Architect</text><text x="36" y="187" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#e6edf3" font-weight="700">Enterprise cloud foundations.</text><text x="36" y="223" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#e6edf3" font-weight="700">Built as code. Designed for teams.</text><path d="M36 253H794" stroke="#263b50"/><text x="36" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#80d4ed" font-weight="700">26</text><text x="36" y="327" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#9baec0" letter-spacing="1">AZURE SUBSCRIPTIONS</text><text x="295" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#80d4ed" font-weight="700">35+</text><text x="295" y="327" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#9baec0" letter-spacing="1">ENGINEERS ONBOARDED</text><text x="574" y="298" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#80d4ed" font-weight="700">Azure</text><text x="574" y="327" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#9baec0" letter-spacing="1">LANDING ZONE · IaC · GITOPS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="name description">
+  <title id="name">Jonathan Aerts · Senior Cloud Platform Architect</title>
+  <desc id="description">Azure infrastructure and automation. A winter sunrise over Mount Fuji reflected in a quiet lake.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102442"/><stop offset=".35" stop-color="#23506b"/>
+      <stop offset=".58" stop-color="#78a8ac"/><stop offset=".74" stop-color="#f8cb9d"/>
+    </linearGradient>
+    <linearGradient id="haze">
+      <stop stop-color="#081b31"/><stop offset=".54" stop-color="#0b2138"/>
+      <stop offset=".63" stop-color="#0d2942" stop-opacity=".91"/><stop offset=".90" stop-color="#0f2d48" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#75b0b6"/><stop offset=".38" stop-color="#34657b"/><stop offset="1" stop-color="#112e49"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff7365"/><stop offset="1" stop-color="#ffc38e"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff967e" stop-opacity=".68"/><stop offset="1" stop-color="#ffa592" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0l-2 12 -3 4 3-1 -5 8 4-1 -7 10 5-2 -7 10 5-1 -8 10 12-3 -1 8h7l-1-8 12 3 -8-11 5 2 -7-10 5 2 -6-10 4 2 -6-10 3 2Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 11) scale(.8)"/>
+      <use xlink:href="#pine" x="13"/><use xlink:href="#pine" transform="translate(25 17) scale(.7)"/>
+      <use xlink:href="#pine" x="38" y="6"/><use xlink:href="#pine" x="51" y="-4"/>
+      <use xlink:href="#pine" transform="translate(67 16) scale(.74)"/>
+    </g>
+    <clipPath id="frame"><rect width="1200" height="344" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V344H0z"/>
+    <circle cx="1023" cy="127" r="205" fill="url(#glow)"/>
+    <g fill="#e1fbff" opacity=".8">
+      <circle cx="652" cy="56" r="1.7"/><circle cx="695" cy="103" r="1"/>
+      <circle cx="747" cy="75" r="1.3"/><circle cx="792" cy="31" r="1.6"/>
+      <circle cx="882" cy="55" r="1"/><circle cx="845" cy="77" r="1.6"/>
+      <circle cx="936" cy="22" r="1.2"/><circle cx="1096" cy="32" r="1.2"/>
+      <circle cx="1156" cy="62" r="1.6"/><circle cx="1177" cy="28" r="1"/>
+      <path d="M733 23l1.5 6L741 31l-6.5 1.5-1.5 6-1.5-6L725 31l6.5-2Z"/>
+    </g>
+    <circle cx="1023" cy="132" r="85" fill="url(#sun)"/>
+    <g fill="#ffdbad" opacity=".68">
+      <path d="M1026 112l65-4 19-5 41 2 17 4 32 1v2Z"/>
+      <path d="M979 129l75-4 21-4 22 2 24 4 51 2Z"/>
+      <path d="M681 138l54-5 27 1 36-4 30 4 24 4Z"/>
+    </g>
+    <!-- Snow and the shaded western slope -->
+    <path fill="#426882" d="M384 212L578 248l130-41 72-31 63-35 36-29 12-3 8-7 12 2 7-2 12 3 12 11 15 9 23 19 70 41 58 26 92 19v38H578Z"/>
+    <path fill="#1e4663" d="M355 208L552 251l128-36 107-46 60-33 42-27 21-3-18 25-35 40 14-7-33 35-90 52Z"/>
+    <path fill="#ffdfc5" d="M799 166l39-26 35-25 16-6 10-7 12 2 7-2 12 3 11 10 20 13 22 17 48 30-45-21-19-6 16 15-33-22-12-5 5 11-27-27-10 11 3-10-13 13-17 10 11-13-24 13-11 1-28 15 14-14Z"/>
+    <path fill="#bedbe5" d="M799 166l39-26 35-25 16-6 10-7 12 2-17 11-16 12 15-4-26 21-12 1-28 15 14-14Z"/>
+    <path fill="#88aebd" d="M940 141l47 42-25-15 13 16-27-26Zm48 23 64 34-30-10Zm-98-21-26 39 15-14-11 20 28-45-11 9Z"/>
+    <path fill="#286076" d="M365 154L584 205l52-12 30 5 46-9 68 20 42-7 28 8 37-8 35 6 62-16 60 17 26-10 50-16 40 8 40-12v76H584Z"/>
+    <path fill="#143d56" d="M395 168L583 198l61 5 60 21 51-6 26 6 35 10 51 1 35 7h66l45-17 45-5 33-14 40-6 69-22v85H583Z"/>
+    <path fill="url(#lake)" d="M0 249H1200V344H0z"/>
+    <path fill="#1b435c" opacity=".53" d="M746 250h326l-50 13 15 2-71 14 29 1-67 17 24 2-49 14-74-26 29-3-73-17 26-3Z"/>
+    <g stroke-linecap="round" fill="none">
+      <path stroke="#ffcd9d" stroke-width="2.5" d="M976 253h85m-60 5h37m-41 5h62m-48 5h19m-39 6h45m-26 8h46m-55 12h26m-3 11h12"/>
+      <path stroke="#a3d8d2" stroke-width="1.5" opacity=".8" d="M756 254h70m16 0h46m-35 12h13m40-10h48m-166 15h18m62 7h61m9 9h23m-175 2h60m39 8h23m51 19h12m77-42h74m-42-10h27m-26 23h18"/>
+    </g>
+    <g fill="#0c293e">
+      <path d="M672 236l80 20 68 26 46 11-114 5-77 37Z"/>
+      <use xlink:href="#grove" transform="translate(708 228) scale(.75)"/>
+      <use xlink:href="#grove" transform="translate(763 250) scale(.52)"/>
+      <use xlink:href="#grove" transform="translate(800 272) scale(.26)"/>
+      <path d="M1200 229l-62 32-19 4-52 15 133 6Z"/>
+      <use xlink:href="#grove" transform="translate(1100 247) scale(.43)"/>
+      <use xlink:href="#grove" transform="translate(1135 210) scale(.91)"/>
+    </g>
+    <g fill="#081e31">
+      <path d="M0 253h640l111 57 58 11 103 23H0Zm1200 18-68 32-19 12-109 29h196Z"/>
+      <use xlink:href="#grove" transform="translate(1127 226) scale(1.38)"/>
+      <use xlink:href="#grove" transform="translate(1071 286) scale(.71)"/>
+      <use xlink:href="#pine" transform="translate(1183 148) scale(2.9)"/>
+      <use xlink:href="#grove" transform="translate(665 223) scale(1.7)"/>
+      <path d="M673 293l36-5 11 12 23-5 66 23 43 26H600Z"/>
+      <use xlink:href="#grove" transform="translate(759 278) scale(.9)"/>
+    </g>
+    <path fill="url(#haze)" d="M0 0H975V344H0z"/>
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+      <path stroke="#70decf" stroke-width="4" d="M64 77h42"/>
+      <text x="123" y="84" font-size="21" font-weight="600" letter-spacing="3.3" fill="#8be7d9">POST LUXEMBOURG</text>
+      <text x="60" y="169" font-size="77" font-weight="700" letter-spacing="-2.8" fill="#f7fcff">Jonathan Aerts</text>
+      <text x="64" y="222" font-size="35" font-weight="500" fill="#d4e5f2">Senior Cloud Platform Architect</text>
+      <text x="65" y="278" font-size="24" font-family="Consolas, Menlo, monospace" fill="#8be7d9">Azure  ·  Terraform  ·  Automation</text>
+    </g>
+  </g>
+</svg>
