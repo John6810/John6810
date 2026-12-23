@@ -2,11 +2,9 @@
   <img src="./hero.svg" width="100%" alt="Jonathan Aerts — Senior Cloud Platform Architect at POST Luxembourg. Azure infrastructure and automation.">
 </p>
 
-I’m an infrastructure engineer at heart. I started with Windows Server and Cisco networks. Today I design and run **Azure platforms at POST Luxembourg** and automate deployments with **Terraform, Terragrunt and Azure DevOps**.
+I started with Windows Server and Cisco networks. Today I build and run **Azure infrastructure at POST Luxembourg**. My favourite part of the job is tracking down a failure and making it easier for the next person to spot.
 
-My favourite part of the job is figuring out why something broke, then building a way for the next person to catch it sooner.
-
-I also write Terraform modules for **Microsoft Foundry** and **Azure API Management**. One of them lets us expose selected REST API operations as tools that AI agents can call through the Model Context Protocol (MCP).
+I also write Terraform modules for **Microsoft Foundry**. One lets us [choose which REST operations to expose as MCP tools](https://jonathan-aerts.dev/blog/foundry-api-management-mcp-tools) through Azure API Management.
 
 ### [My articles on Azure and Terraform](https://jonathan-aerts.dev/blog)
 
@@ -16,7 +14,7 @@ A user opened Windows App and found no desktops. I traced the missing DNS record
 
 **[What changed in our second Azure landing zone?](https://jonathan-aerts.dev/blog/second-landing-zone-real-test)**
 
-Six values changed in the template. We still had to choose IP ranges, grant the pipeline access and decide what to deploy first.
+My notes list six inputs we changed. We still had to choose IP ranges, grant the pipeline access and decide what to deploy first.
 
 **[How we test a shared Terraform module library](https://jonathan-aerts.dev/blog/terraform-module-library-as-a-product)**
 
